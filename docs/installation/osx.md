@@ -20,6 +20,7 @@ source .venv/bin/activate
 
 # install everything (depending on your use case you might not need all extras,
 # check your respective platform guides)
+# Note: The quotes around the package name are required for zsh to prevent glob expansion
 uv pip install 'dimos[misc,sim,visualization,agents,web,perception,unitree,manipulation,cpu,dev]'
 ```
 
